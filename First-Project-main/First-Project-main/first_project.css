@@ -1,0 +1,319 @@
+* {
+ font-family: 'Arial'
+}
+a.plain {
+  color: inherit;
+  text-decoration: none;
+  background: none;
+  font: inherit;
+}
+body{
+    background-color:#101528;
+    color: white;
+}
+
+
+.container1 
+{
+    display: flex; 
+    align-items: center; 
+    gap: 10px;   
+    margin: 10px;
+}
+
+.container2
+{
+    display: flex; 
+    align-items: center; 
+    gap: 10px; 
+    border-radius: 10px;
+    background-color:#442c97 ;
+    margin: 10px;
+}
+
+.img1{
+     width: 30px;
+    height: 30px;
+}
+.img2{
+    width: 30px;
+    height: 30px;
+   margin: 10px;
+}
+
+.container
+{
+    display: flex; 
+    align-items: center;    
+    justify-content: space-between;
+    height: 50px;
+    
+}
+
+.Cards{
+    display: flex; 
+    justify-content: space-between;
+}
+
+.card{
+    display: flex; 
+    align-items: center; 
+    gap: 10px;
+    border-radius: 10px;
+    background-color: #212644;
+    margin: 10px;
+    flex: 1;
+}
+
+
+.img3{
+    width: 40px;
+    height: 40px;
+   margin: 10px;
+
+}
+
+.Form{
+    background-color: #212644;
+    border-radius: 10px;
+    height: 85px; 
+    margin: 10px;
+}
+
+#form1 input,
+#form1 select{
+    background-color: #151c2f;
+    color: white;
+    border-radius: 10px;
+    border: 1px solid #2d3557;
+    padding: 6px 8px;
+   
+    
+}
+
+#form1{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin: 10px;
+
+}
+
+.btn1{
+    background-color:#442c97 ;
+
+}
+
+#form2 input,
+#form2 select{
+    background-color: #151c2f;
+    color: white;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    margin-top: 30px; 
+    margin-right: 150px;
+}
+
+#form2{
+    display: flex; 
+    justify-content: space-between;
+}
+
+.input{
+    width: 50%;
+}
+
+.film1{
+    border-radius: 10px;
+    background-color: #151c2f;
+    width: 180px;
+    height: auto;
+    min-height: 220px;
+    padding: 8px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.film1 img.poster{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 4px;
+    background-color: #0d1220;
+}
+
+.films{
+    display: flex;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.error{
+    color: red;
+}
+/* ---------- recommend.css : extends first_project.css ---------- */
+
+/* the add-form panel needs to grow, unlike the fixed 85px one */
+.Form.auto{
+    height: auto;
+    padding-bottom: 10px;
+}
+
+#recform{
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin: 10px;
+    flex-wrap: wrap;
+}
+
+#recform input,
+#recform select{
+    background-color: #151c2f;
+    color: white;
+    border-radius: 10px;
+    border: 1px solid #2d3557;
+    padding: 6px 8px;
+}
+
+/* buttons (only loaded on this page, so first_project is untouched) */
+button{
+    font-family: inherit;
+}
+
+.btn1{
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 14px;
+    cursor: pointer;
+    background-color: #442c97;
+}
+
+.btn1:hover{
+    filter: brightness(1.15);
+}
+
+.btn1:disabled{
+    background-color: #2a2f4d;
+    color: #8f95b5;
+    cursor: default;
+    filter: none;
+}
+
+.btn1.ghost{
+    background-color: #2a2f4d;
+}
+
+/* ---------- results grid ---------- */
+.films{
+    flex-wrap: wrap;
+    align-items: stretch;
+    justify-content: flex-start;
+    margin: 10px;
+}
+
+.rec-card{
+    background-color: #151c2f;
+    border-radius: 10px;
+    width: 210px;
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    box-sizing: border-box;
+}
+
+.rec-card h4{
+    margin: 0 0 2px;
+    font-size: 15px;
+    line-height: 1.2;
+}
+
+.rec-card p{
+    margin: 0;
+    font-size: 13px;
+    color: #c9cde0;
+}
+
+.rec-card .stars{
+    color: #f2c14e;
+    letter-spacing: 2px;
+    font-size: 14px;
+}
+
+.rec-card .reason{
+    color: #9b8cff;
+    font-size: 12px;
+    font-style: italic;
+}
+
+.rec-actions{
+    display: flex;
+    gap: 8px;
+    margin-top: auto;
+    padding-top: 10px;
+}
+
+.rec-actions .btn1{
+    flex: 1;
+    font-size: 12px;
+    padding: 7px 6px;
+}
+
+.empty{
+    color: #9aa0bd;
+    font-style: italic;
+    padding: 25px 10px;
+}
+
+/* ---------- toast ---------- */
+.toast{
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    background-color: #442c97;
+    color: white;
+    padding: 12px 18px;
+    border-radius: 10px;
+    opacity: 0;
+    transform: translateY(10px);
+    transition: opacity .25s, transform .25s;
+    pointer-events: none;
+    z-index: 10;
+}
+
+.toast.show{
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.my-list-link {
+    background-color: #442c97 !important;
+    padding: 10px 18px !important;
+    border-radius: 10px;
+    color: white !important;
+}
+
+.list-buttons {
+    display: flex;
+    gap: 15px;
+    margin: 20px 10px;
+}
+
+.list-buttons button {
+    background-color: #442c97;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.list-buttons button:hover {
+    background-color: #6045bd;
+}

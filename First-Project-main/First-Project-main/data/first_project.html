@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en"> 
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Watchlist</title>
+    <link rel="stylesheet" href="./first_project.css">
+</head>
+<body>
+    <div class="container">
+        <div class="container1">
+            <img  class="img1"  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflEfdsxJno7w4D02GqZTiLBrJUWPbi1agfjvhU1A5pw&s=10">
+            <h3>Movie Watchlist</h3>
+        </div>
+        <a class="plain my-list-link" href="mylist.html">
+    My List 
+</a>
+        <a class="plain" href="recommend.html">
+        <div class="container2">
+            <img class="img2"  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTf-Oqd0c3B8N-nTysaOGtP5nHXKteuopJM6UK1Q1H1Yw&s=10">
+            <p >what should I watch tonight?</p>
+        </div>
+        </a>
+    </div>
+
+    <hr>
+
+<!--/////////////////////////////////////////////////////////////////////-->
+    <div class="Cards">
+        <div  class="card">
+            <img class="img3"  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQflEfdsxJno7w4D02GqZTiLBrJUWPbi1agfjvhU1A5pw&s=10">
+            <div id="card1">
+                <h3 id="total"> </h3>
+            </div>
+            <p>Total Movies</p>
+        </div>
+
+        <div class="card">
+            <img class="img3"  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8yD9N-STtuDw01OU36IDmn2JIJ2V6IvZTM-eF1KMBkw&s=10">
+            <div id="card2">
+                 <h3 class="watch"> </h3>
+            </div>
+            <p>Watched</p>
+        </div>
+
+        <div class="card">
+            <img class="img3" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRO70Uec-prM5-B02JE46QayQ8K4Sx6CdOoSDkK_bP74g&s=10">
+            <div id="card3">
+                <h3 id="avgrate"> </h3>
+            </div>
+            <p>Average Rating</p>
+        </div>
+    </div>
+
+<!--/////////////////////////////////////////////////////////////////////////-->
+    <div class="Form">
+        <form  id="form1">
+
+            <h3>Add a Movie</h3>
+
+            <label for="title">Title</label>
+            <input type="text" id="title" placeholder="Enter movie title" required>
+            <span id="errortitle" class="error"></span>
+
+            <label for="genre">Genre</label>
+            <select id="genre" required>
+                <option value="" >Select genre</option>
+                <option value="action">Action</option>
+                <option value="comedy">Comedy</option>
+                <option value="drama">Drama</option>
+                <option value="horror">Horror</option>
+                <option value="romance">Romance</option>
+            </select>
+
+
+            <label for="year">Year</label>
+            <input type="number" id="year" required min="1990" max="2026">
+
+
+            <label for="rating">Rating</label>
+             <select id="rating" required>
+                <option value="" >Select rating</option>
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+            </select>
+
+
+            <button id="btnn" class="btn1" type="submit">Add Movie</button>
+
+        </form>
+    </div>
+
+<!--///////////////////////////////////////////////////////////////////////////-->
+    
+
+        <div class="search">
+            <form id="form2">
+                
+                
+                <label  for="searchtitle"></label>               
+                <input class="input" type="search" id="searchtitle" placeholder="Search by title" required>
+                
+
+                <label for="searchgenres"></label>
+                <select id="searchgenres">
+                    <option value="">All Genres</option>
+                    <option value="action">Action</option>
+                    <option value="comedy">Comedy</option>
+                    <option value="drama">Drama</option>
+                    <option value="horror">Horror</option>
+                    <option value="romance">Romance</option>
+                </select>
+                
+                
+                
+                <label for="searchrating"></label>
+                <select id="searchrating">
+                    <option value="">Rating</option>
+                    <option value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                </select>
+
+            </form>
+         </div>
+         <!--///////////////////////////////////////////////////////-->
+
+         <div id="filmms" class="films">
+            <div id="filmm1" class="film1">
+
+            </div>
+         </div>
+    
+    
+
+     <script src="./first_project.js"></script>
+</body>
+</html>
